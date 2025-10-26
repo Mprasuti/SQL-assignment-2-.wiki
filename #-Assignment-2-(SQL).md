@@ -34,3 +34,15 @@
 <img width="1761" height="937" alt="image" src="https://github.com/user-attachments/assets/665899d4-4856-42ee-9d5f-b954ef0372de" />
 16. Display the employee name and their hire date in the format DD-MON-YYYY
 <img width="1781" height="928" alt="image" src="https://github.com/user-attachments/assets/875446fd-ec64-4f1a-bca6-d28042461879" />
+18. Display the employee name, hire_date, and last day of the hire month
+<img width="1765" height="942" alt="image" src="https://github.com/user-attachments/assets/4b2bb162-3742-4a59-8bf8-30430d1a9278" />
+19.Display the employee name and the number of months worked till today
+<img width="1768" height="947" alt="image" src="https://github.com/user-attachments/assets/b2dffdf9-aa57-402a-9f26-a103f128db09" />
+20.Display the employee name and the hire year
+<img width="1769" height="938" alt="image" src="https://github.com/user-attachments/assets/76c51c34-d117-4e52-99d9-651f1dd77a99" />
+21.Display the employee name and hire_date + 30 days using date arithmetic
+<img width="1765" height="944" alt="image" src="https://github.com/user-attachments/assets/c91029d6-d1fe-4707-9aa5-5cb4d7c63098" />
+22.Display the employee name, hire_date, and add 6 months to hire_date using ADD_MONTHS.
+<img width="1761" height="936" alt="image" src="https://github.com/user-attachments/assets/3df8f035-34be-43b2-a075-a6baa1216932" />
+23.Display the employee name and the day name (e.g., Monday, Tuesday) of their hire_date
+<img width="1762" height="932" alt="image" src="https://github.com/user-attachments/assets/85fb68f4-8606-4a8d-88eb-9b44957c9b26" />
